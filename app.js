@@ -240,11 +240,8 @@ function renderizarGrid(pelis) {
     ).join("");
 }
 
-//============== NUEVA FUNCIÓN: FILTRAR PELÍCULAS ==============//
-/**
- * Filtra las películas según el texto de búsqueda y el género seleccionado
- * Obtiene los valores de los inputs, filtra el array de películas y renderiza los resultados
- */
+//============== FILTRAR PELÍCULAS ==============//
+
 function filtrarPeliculas() {
     // Obtener valores de los filtros
     let textoBusqueda = document.querySelector("#inputBuscar").value.toLowerCase().trim();
@@ -413,4 +410,5 @@ function scrollSlider(direccion) {
         behavior: "smooth"
     });
 }
+
     
