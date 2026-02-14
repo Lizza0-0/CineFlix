@@ -50,7 +50,7 @@ function eventos() {
     //boton guardar 
     document.querySelector("#btnGuardarPelicula").addEventListener("click", guardarPelicula);
     
-    // ========== NUEVO: EVENTOS DE BÚSQUEDA Y FILTRADO ==========
+    // ========== EVENTOS DE BÚSQUEDA Y FILTRADO ==========
     // Event listener para el buscador de películas
     document.querySelector("#inputBuscar").addEventListener("input", filtrarPeliculas);
     
@@ -412,3 +412,4 @@ function scrollSlider(direccion) {
 }
 
     
+
